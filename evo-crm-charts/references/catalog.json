@@ -1,0 +1,2765 @@
+{
+  "source": {
+    "file": "EVO Crm",
+    "fileKey": "RMNHODwNkzRvyObMX3RyR4",
+    "page": "PC端",
+    "pageId": "177:697",
+    "name": "图表汇总",
+    "id": "2560:6378",
+    "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-6378",
+    "size": [
+      1920,
+      4568
+    ],
+    "layout": {
+      "kind": "VERTICAL",
+      "paddingTRBL": [
+        24,
+        32,
+        24,
+        32
+      ],
+      "gap": 8,
+      "main": "MIN",
+      "cross": "MIN"
+    },
+    "colorProfile": "DISPLAY_P3",
+    "date": "2026-12-26"
+  },
+  "rows": [
+    {
+      "row": 0,
+      "id": "2560:6379",
+      "name": "Row 0 / 卡片尺寸与配色规则",
+      "gap": 16,
+      "height": 446,
+      "width": 1856,
+      "cards": [
+        "grid",
+        "palette"
+      ]
+    },
+    {
+      "row": 1,
+      "id": "2560:6597",
+      "name": "Row 1 / KPI Metric Cards",
+      "gap": 8,
+      "height": 98,
+      "width": 1856,
+      "cards": [
+        "kpi-amount",
+        "kpi-rate",
+        "kpi-target",
+        "kpi-risk"
+      ]
+    },
+    {
+      "row": 2,
+      "id": "2560:6728",
+      "name": "Row 2 / Hero Core Charts",
+      "gap": 8,
+      "height": 428,
+      "width": 1856,
+      "cards": [
+        "funnel",
+        "forecast"
+      ]
+    },
+    {
+      "row": 3,
+      "id": "2560:7109",
+      "name": "Row 3 / Secondary & AI Compact Charts",
+      "gap": 8,
+      "height": 356,
+      "width": 1856,
+      "cards": [
+        "donut",
+        "dot-bar",
+        "ranking"
+      ]
+    },
+    {
+      "row": 4,
+      "id": "2560:7702",
+      "name": "Row 4 / Gauge + Grouped Bar + Stacked Bar",
+      "gap": 8,
+      "height": 410,
+      "width": 1856,
+      "cards": [
+        "gauge",
+        "grouped-bar",
+        "stacked-bar"
+      ]
+    },
+    {
+      "row": 5,
+      "id": "2560:7979",
+      "name": "Row 5 / Full-Width 24-Col Combo Chart",
+      "gap": 0,
+      "height": 410,
+      "width": 1856,
+      "cards": [
+        "combo"
+      ]
+    },
+    {
+      "row": 6,
+      "id": "2560:8212",
+      "name": "Row 6 / Enhanced Data Table (Full-Width)",
+      "gap": 0,
+      "height": 420,
+      "width": 1856,
+      "cards": [
+        "table"
+      ]
+    },
+    {
+      "row": 7,
+      "id": "2560:8499",
+      "name": "Row 7 / P0 Boundary & AI Streaming States",
+      "gap": 8,
+      "height": 224,
+      "width": 1856,
+      "cards": [
+        "loading",
+        "empty",
+        "restricted"
+      ]
+    },
+    {
+      "row": 8,
+      "id": "2560:8560",
+      "name": "Row 8 / CRM Advanced: Bubble + Waterfall + Sankey",
+      "gap": 8,
+      "height": 410,
+      "width": 1856,
+      "cards": [
+        "bubble",
+        "waterfall",
+        "sankey"
+      ]
+    },
+    {
+      "row": 9,
+      "id": "2560:8747",
+      "name": "Row 9 / CRM Advanced: Cohort + Heatmap + Radar",
+      "gap": 8,
+      "height": 410,
+      "width": 1856,
+      "cards": [
+        "cohort",
+        "heatmap",
+        "radar"
+      ]
+    },
+    {
+      "row": 10,
+      "id": "2560:8996",
+      "name": "Row 10 / CRM Deep: Gantt + Org Graph + Diverging Tornado",
+      "gap": 8,
+      "height": 410,
+      "width": 1856,
+      "cards": [
+        "gantt",
+        "committee",
+        "tornado"
+      ]
+    },
+    {
+      "row": 11,
+      "id": "2560:9294",
+      "name": "Row 11 / CRM Deep: Treemap + Bullet + BoxPlot",
+      "gap": 8,
+      "height": 410,
+      "width": 1856,
+      "cards": [
+        "treemap",
+        "bullet",
+        "boxplot"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "id": "2560:6380",
+      "slug": "grid",
+      "category": "规范",
+      "label": "卡片尺寸与栅格",
+      "aliases": [
+        "尺寸规则",
+        "64栏",
+        "64栅格",
+        "宽高",
+        "卡片布局",
+        "拖拽",
+        "排版",
+        "grid",
+        "size"
+      ],
+      "intent": "决定看板每行放几张卡、卡片多高，以及拖拽吸附方式。",
+      "fields": "容器净宽、列跨度、内容高度",
+      "visual": "64 栏，宽高分别选档。宽 16、32、48、64 栏，高 98、224、356、410 px。",
+      "check": "槽宽 8 px。横向每次 1 栏，纵向从所选高度起每次 8 px。追问条和宽表可撑高。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:6381",
+          "size": [
+            870,
+            25
+          ]
+        },
+        {
+          "role": "宽度",
+          "id": "2560:6387",
+          "size": [
+            870,
+            172
+          ]
+        },
+        {
+          "role": "高度",
+          "id": "2560:6443",
+          "size": [
+            870,
+            104
+          ]
+        },
+        {
+          "role": "拖拽",
+          "id": "2560:6484",
+          "size": [
+            870,
+            33
+          ]
+        }
+      ],
+      "figmaName": "Spec / 卡片尺寸规则（64 栅格 · 宽4档×高4档）",
+      "type": "FRAME",
+      "row": 0,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-6380",
+      "size": [
+        920,
+        446
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          20,
+          24,
+          18,
+          24
+        ],
+        "gap": 12,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 20,
+      "preview": "assets/previews/grid.png",
+      "layers": "assets/layers/grid.json",
+      "counts": {
+        "FRAME": 44,
+        "TEXT": 41,
+        "VECTOR": 2,
+        "RECTANGLE": 21
+      }
+    },
+    {
+      "id": "2560:6488",
+      "slug": "palette",
+      "category": "规范",
+      "label": "图表配色",
+      "aliases": [
+        "颜色",
+        "色板",
+        "色彩",
+        "配色规则",
+        "斜纹",
+        "语义色",
+        "图表颜色",
+        "palette",
+        "colors"
+      ],
+      "intent": "确定焦点、对照、风险和预测的颜色及纹理。",
+      "fields": "系列含义、选中项、风险方向",
+      "visual": "聚焦蓝、石墨黑、珊瑚橙为主。实色突出当前项，45° 斜纹弱化上下文。",
+      "check": "单图高饱和色最多 3 种。多维图使用规定的顺位，保留文字或形状区分。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:6489",
+          "size": [
+            870,
+            25
+          ]
+        },
+        {
+          "role": "三主色",
+          "id": "2560:6495",
+          "size": [
+            870,
+            77
+          ]
+        },
+        {
+          "role": "语义色和斜纹",
+          "id": "2560:6517",
+          "size": [
+            870,
+            143
+          ]
+        },
+        {
+          "role": "中性色和多系列",
+          "id": "2560:6554",
+          "size": [
+            870,
+            78
+          ]
+        }
+      ],
+      "figmaName": "Spec / 图表配色规则（EVO Charts）",
+      "type": "FRAME",
+      "row": 0,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-6488",
+      "size": [
+        920,
+        446
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          22,
+          24,
+          22,
+          24
+        ],
+        "gap": 14,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 20,
+      "preview": "assets/previews/palette.png",
+      "layers": "assets/layers/palette.json",
+      "counts": {
+        "FRAME": 58,
+        "TEXT": 43,
+        "VECTOR": 2,
+        "ELLIPSE": 6
+      }
+    },
+    {
+      "id": "2560:6598",
+      "slug": "kpi-amount",
+      "category": "指标",
+      "label": "签约额指标卡",
+      "aliases": [
+        "本月签约额",
+        "签约金额",
+        "销售额",
+        "回款额指标",
+        "金额卡",
+        "点阵迷你图",
+        "amount",
+        "KPI",
+        "月度签约",
+        "签约额环比",
+        "合同金额",
+        "签约额",
+        "revenue KPI"
+      ],
+      "intent": "用一个金额和环比概括当前业绩。",
+      "fields": "本期金额、对比期及其金额，可选分时序列",
+      "visual": "左侧大号金额配变化胶囊，右侧 112×42 的蓝色点阵微图。",
+      "check": "先统一币种和金额单位。上期为零或缺失时不报百分比增长。没有分时数据可省略微图。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:6599",
+          "size": [
+            418,
+            28
+          ]
+        },
+        {
+          "role": "金额和点阵",
+          "id": "2560:6606",
+          "size": [
+            418,
+            42
+          ]
+        }
+      ],
+      "figmaName": "KPI / 本月签约额",
+      "type": "FRAME",
+      "row": 1,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-6598",
+      "size": [
+        458,
+        98
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          12,
+          20,
+          12,
+          20
+        ],
+        "gap": 4,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/kpi-amount.png",
+      "layers": "assets/layers/kpi-amount.json",
+      "counts": {
+        "FRAME": 8,
+        "TEXT": 3,
+        "VECTOR": 4,
+        "INSTANCE": 1,
+        "ELLIPSE": 32
+      }
+    },
+    {
+      "id": "2560:6645",
+      "slug": "kpi-rate",
+      "category": "指标",
+      "label": "赢单率指标卡",
+      "aliases": [
+        "商机赢单率",
+        "近30天赢单率",
+        "转化率指标",
+        "比例卡",
+        "比率卡",
+        "迷你折线",
+        "sparkline",
+        "win rate",
+        "KPI",
+        "赢单率",
+        "转化率卡",
+        "成交率",
+        "win rate KPI"
+      ],
+      "intent": "展示一个比例、变化和短期走势。",
+      "fields": "统计周期、分子、分母、对比值，可选时序",
+      "visual": "右侧 118×44 蓝色面积微图，末点高亮，左侧比率配浅蓝胶囊。",
+      "check": "写明赢单率分母。两个比例的绝对差用百分点，相对变化用百分比。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:6646",
+          "size": [
+            418,
+            28
+          ]
+        },
+        {
+          "role": "比率和面积微图",
+          "id": "2560:6653",
+          "size": [
+            418,
+            44
+          ]
+        }
+      ],
+      "figmaName": "KPI / 商机赢单率",
+      "type": "FRAME",
+      "row": 1,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-6645",
+      "size": [
+        458,
+        98
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          12,
+          20,
+          12,
+          20
+        ],
+        "gap": 4,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/kpi-rate.png",
+      "layers": "assets/layers/kpi-rate.json",
+      "counts": {
+        "FRAME": 8,
+        "TEXT": 3,
+        "VECTOR": 7,
+        "INSTANCE": 1
+      }
+    },
+    {
+      "id": "2560:6663",
+      "slug": "kpi-target",
+      "category": "指标",
+      "label": "目标达成率指标卡",
+      "aliases": [
+        "目标进度卡",
+        "业绩目标达成",
+        "完成率卡",
+        "时间基准",
+        "目标KPI",
+        "目标达成率",
+        "target progress",
+        "KPI",
+        "业绩完成率",
+        "目标达成率卡",
+        "单个目标进度",
+        "达成进度"
+      ],
+      "intent": "用一张紧凑卡比较完成进度与时间进度。",
+      "fields": "当前值、目标值、时间进度、周期",
+      "visual": "右侧斜纹进度条叠加黑色基准线，下方交代目标和基准。",
+      "check": "完成率按实际除以目标计算。与时间进度的差用百分点，超额时保留真实数字。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:6664",
+          "size": [
+            418,
+            28
+          ]
+        },
+        {
+          "role": "达成率和进度条",
+          "id": "2560:6671",
+          "size": [
+            418,
+            42
+          ]
+        }
+      ],
+      "figmaName": "KPI / Q4 目标达成率",
+      "type": "FRAME",
+      "row": 1,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-6663",
+      "size": [
+        458,
+        98
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          12,
+          20,
+          12,
+          20
+        ],
+        "gap": 4,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/kpi-target.png",
+      "layers": "assets/layers/kpi-target.json",
+      "counts": {
+        "FRAME": 11,
+        "TEXT": 4,
+        "VECTOR": 21,
+        "RECTANGLE": 1
+      }
+    },
+    {
+      "id": "2560:6700",
+      "slug": "kpi-risk",
+      "category": "指标",
+      "label": "高危停滞指标卡",
+      "aliases": [
+        "高危停滞商机",
+        "风险指标",
+        "超期未跟进",
+        "停滞数量",
+        "预警卡",
+        "风险卡",
+        "at risk",
+        "KPI",
+        "风险单",
+        "高危商机",
+        "停滞商机数量",
+        "未跟进商机",
+        "高危单数"
+      ],
+      "intent": "突出需立即跟进的商机数量及受影响金额。",
+      "fields": "停滞阈值、风险单数、金额、统计范围和总数",
+      "visual": "主值为单数，浅橙胶囊显示金额，右侧 12 段刻度和占比。",
+      "check": "阈值来自业务定义。风险占比和金额分开计算，刻度按占比重新着色。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:6701",
+          "size": [
+            418,
+            28
+          ]
+        },
+        {
+          "role": "风险数量和分段表",
+          "id": "2560:6708",
+          "size": [
+            418,
+            45
+          ]
+        }
+      ],
+      "figmaName": "KPI / 高危停滞商机",
+      "type": "FRAME",
+      "row": 1,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-6700",
+      "size": [
+        458,
+        98
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          12,
+          20,
+          12,
+          20
+        ],
+        "gap": 4,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/kpi-risk.png",
+      "layers": "assets/layers/kpi-risk.json",
+      "counts": {
+        "FRAME": 9,
+        "TEXT": 4,
+        "VECTOR": 3,
+        "RECTANGLE": 12
+      }
+    },
+    {
+      "id": "2560:6729",
+      "slug": "funnel",
+      "category": "转化与趋势",
+      "label": "销售漏斗",
+      "aliases": [
+        "销售漏斗转化分析",
+        "转化漏斗",
+        "漏斗图",
+        "漏斗",
+        "各阶段转化",
+        "阶段流失",
+        "漏损",
+        "销售转化",
+        "funnel",
+        "阶段转化",
+        "逐级转化",
+        "各环节流失",
+        "哪一步流失",
+        "掉单",
+        "阶段转化率",
+        "漏斗转化率"
+      ],
+      "intent": "沿有序阶段定位从哪一步开始流失。",
+      "fields": "同一批次的阶段名、各阶段数量、时间与筛选条件，可选焦点阶段",
+      "visual": "从左到右排列同底线渐变柱和斜坡，阶段名与数量在上。当前柱实蓝，其余斜纹。浮层连接底部「问问 EVO」上下文。",
+      "check": "相邻转化率为本阶段数除以上一阶段数。流失率为 1 减转化率。首段及上一段为零时不报转化。快照存量不能直接当漏斗流量。",
+      "parts": [
+        {
+          "role": "标题与筛选",
+          "id": "2560:6730",
+          "size": [
+            1076,
+            30
+          ]
+        },
+        {
+          "role": "阶段柱和浮层",
+          "id": "2560:6745",
+          "size": [
+            1076,
+            252
+          ]
+        },
+        {
+          "role": "追问条",
+          "id": "2560:6974",
+          "size": [
+            1076,
+            90
+          ]
+        }
+      ],
+      "figmaName": "Card / 销售漏斗转化分析 (Zentra×EVO)",
+      "type": "FRAME",
+      "row": 2,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-6729",
+      "size": [
+        1120,
+        428
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/funnel.png",
+      "layers": "assets/layers/funnel.json",
+      "counts": {
+        "FRAME": 35,
+        "TEXT": 29,
+        "INSTANCE": 4,
+        "VECTOR": 193,
+        "RECTANGLE": 11
+      }
+    },
+    {
+      "id": "2560:6997",
+      "slug": "forecast",
+      "category": "转化与趋势",
+      "label": "回款趋势与 AI 预测",
+      "aliases": [
+        "月度回款趋势",
+        "回款预测",
+        "趋势图",
+        "折线图",
+        "趋势预测",
+        "AI预测",
+        "置信带",
+        "同比趋势",
+        "line chart",
+        "forecast",
+        "实际回款",
+        "回款走势",
+        "回款趋势",
+        "预测区间",
+        "同比曲线",
+        "实绩和预测",
+        "趋势折线",
+        "预测趋势",
+        "趋势线",
+        "同比回款",
+        "line forecast"
+      ],
+      "intent": "对照实际与同期走势，区分已发生和未来预测。",
+      "fields": "时间、实际值，可选同期值、预测值、上下界、置信度和洞察依据",
+      "visual": "蓝色实际线、黑色同期线，预测从最后一个实点接出蓝色虚线。预测区浅底斜纹，置信带、洞察条和右下图例各自独立。",
+      "check": "按时间对齐。缺预测就只画已知部分，缺区间或置信度则省略对应元素。避免把示例预测或 AI 建议当事实。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:6998",
+          "size": [
+            684,
+            28
+          ]
+        },
+        {
+          "role": "趋势和预测区",
+          "id": "2560:7006",
+          "size": [
+            684,
+            266
+          ]
+        },
+        {
+          "role": "洞察条",
+          "id": "2560:7088",
+          "size": [
+            684,
+            34
+          ]
+        },
+        {
+          "role": "单位与图例",
+          "id": "2560:7096",
+          "size": [
+            684,
+            17
+          ]
+        }
+      ],
+      "figmaName": "Card / 月度回款趋势与 AI 预测",
+      "type": "FRAME",
+      "row": 2,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-6997",
+      "size": [
+        728,
+        428
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 8,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/forecast.png",
+      "layers": "assets/layers/forecast.json",
+      "counts": {
+        "FRAME": 25,
+        "TEXT": 24,
+        "VECTOR": 55,
+        "RECTANGLE": 5,
+        "ELLIPSE": 3,
+        "INSTANCE": 1
+      }
+    },
+    {
+      "id": "2560:7110",
+      "slug": "donut",
+      "category": "构成与对比",
+      "label": "商机来源环形图",
+      "aliases": [
+        "商机来源构成",
+        "来源占比",
+        "渠道占比",
+        "分段圆角环形图",
+        "环形图",
+        "圆环",
+        "饼图",
+        "donut",
+        "doughnut",
+        "渠道构成",
+        "来源分布",
+        "来源构成",
+        "来源比例",
+        "来源百分比",
+        "渠道百分比",
+        "来源份额",
+        "环图",
+        "饼状图",
+        "渠道来源",
+        "圆环图",
+        "pie chart"
+      ],
+      "intent": "比较少量互斥来源的构成，可另展示整体指标。",
+      "fields": "类别及各项非负数量或已知占比，可选合计和独立中心指标",
+      "visual": "左侧 210×210 分段圆环，22 px 圆头描边，保留段间间隙。右侧对齐色点、类别、数量、比例。",
+      "check": "只有占比时核对同一分母与合计约 100%，隐藏未知单数、总计和中心指标。有数量但无独立指标时中心可用总数。总计为零不绘制满环。",
+      "parts": [
+        {
+          "role": "标题与筛选",
+          "id": "2560:7111",
+          "size": [
+            532,
+            28
+          ]
+        },
+        {
+          "role": "圆环和图例",
+          "id": "2560:7121",
+          "size": [
+            532,
+            210
+          ]
+        },
+        {
+          "role": "范围与总数",
+          "id": "2560:7160",
+          "size": [
+            532,
+            17
+          ]
+        }
+      ],
+      "figmaName": "Card / 商机来源构成 (分段圆角环形图)",
+      "type": "FRAME",
+      "row": 3,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-7110",
+      "size": [
+        576,
+        356
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/donut.png",
+      "layers": "assets/layers/donut.json",
+      "counts": {
+        "FRAME": 24,
+        "TEXT": 18,
+        "VECTOR": 7,
+        "ELLIPSE": 4
+      }
+    },
+    {
+      "id": "2560:7163",
+      "slug": "dot-bar",
+      "category": "构成与对比",
+      "label": "新签单量点阵柱图",
+      "aliases": [
+        "月度新签单量动量",
+        "签单量",
+        "单量动量",
+        "点阵柱状图",
+        "点阵图",
+        "点阵柱",
+        "峰值月",
+        "dot matrix",
+        "dot bar",
+        "每月新签",
+        "新签数量",
+        "新签单量",
+        "签单数",
+        "单量变化",
+        "月度峰值",
+        "点阵柱形图"
+      ],
+      "intent": "强调离散计数在各月的起伏和峰值。",
+      "fields": "有序周期、各期单量，可选对比期",
+      "visual": "每月用三列圆点自下向上堆叠，常规月浅灰，峰值月珊瑚橙。浮层显示当期准确值。",
+      "check": "明确每点代表的量和舍入方式。峰值及其变化由数据计算，零与缺失要区分。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:7164",
+          "size": [
+            532,
+            28
+          ]
+        },
+        {
+          "role": "点阵和浮层",
+          "id": "2560:7172",
+          "size": [
+            532,
+            222
+          ]
+        },
+        {
+          "role": "峰值与图例",
+          "id": "2560:7480",
+          "size": [
+            532,
+            17
+          ]
+        }
+      ],
+      "figmaName": "Card / 月度新签单量动量 (点阵柱图)",
+      "type": "FRAME",
+      "row": 3,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-7163",
+      "size": [
+        576,
+        356
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/dot-bar.png",
+      "layers": "assets/layers/dot-bar.json",
+      "counts": {
+        "FRAME": 13,
+        "TEXT": 18,
+        "VECTOR": 288,
+        "RECTANGLE": 7
+      }
+    },
+    {
+      "id": "2560:7489",
+      "slug": "ranking",
+      "category": "构成与对比",
+      "label": "团队签单排行",
+      "aliases": [
+        "团队排名",
+        "签单排行",
+        "销售排行",
+        "回款排行",
+        "排行榜",
+        "斜线条形",
+        "顾问排名",
+        "leaderboard",
+        "ranking",
+        "谁排第一",
+        "排名",
+        "排行",
+        "销售榜",
+        "前十名",
+        "前五名",
+        "top10",
+        "榜单",
+        "销售业绩排名",
+        "业绩排行"
+      ],
+      "intent": "按金额排名，同时比较每个人的目标完成率。",
+      "fields": "销售、团队、排序指标、实际金额、目标、状态规则",
+      "visual": "头像和团队在左，斜纹横条和百分比居中，金额与状态对齐在右。32 px 表头，53 px 数据行。",
+      "check": "排序按选定指标，进度按各自目标计算。无目标不画伪进度，标签须匹配规则。",
+      "parts": [
+        {
+          "role": "标题与排序",
+          "id": "2560:7490",
+          "size": [
+            644,
+            28
+          ]
+        },
+        {
+          "role": "排行表",
+          "id": "2560:7502",
+          "size": [
+            644,
+            247
+          ]
+        },
+        {
+          "role": "目标与图例",
+          "id": "2560:7690",
+          "size": [
+            644,
+            17
+          ]
+        }
+      ],
+      "figmaName": "Card / 华东团队签单排行 (对话流单卡 + 斜线条形)",
+      "type": "FRAME",
+      "row": 3,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-7489",
+      "size": [
+        688,
+        356
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/ranking.png",
+      "layers": "assets/layers/ranking.json",
+      "counts": {
+        "FRAME": 62,
+        "TEXT": 34,
+        "INSTANCE": 1,
+        "VECTOR": 111,
+        "RECTANGLE": 6
+      }
+    },
+    {
+      "id": "2560:7703",
+      "slug": "gauge",
+      "category": "构成与对比",
+      "label": "目标达成仪表盘",
+      "aliases": [
+        "仪表盘",
+        "半环",
+        "仪表图",
+        "目标仪表",
+        "业绩达成仪表",
+        "进度仪表",
+        "gauge",
+        "半圆仪表",
+        "总体目标达成",
+        "整体完成率",
+        "总目标",
+        "仪表盘图"
+      ],
+      "intent": "突出单个总体达成率，并拆分团队贡献。",
+      "fields": "总完成额、目标额、时间基准，可选团队明细",
+      "visual": "24 px 圆头半环，中间放百分比和分子分母，黑色时间指针，底部用横条对比团队。",
+      "check": "总达成率用总额除以总目标。不要平均团队百分比。时间指针与完成弧分别定位。",
+      "parts": [
+        {
+          "role": "标题与周期",
+          "id": "2560:7704",
+          "size": [
+            516,
+            30
+          ]
+        },
+        {
+          "role": "半环仪表",
+          "id": "2560:7715",
+          "size": [
+            516,
+            180
+          ]
+        },
+        {
+          "role": "团队条",
+          "id": "2560:7726",
+          "size": [
+            516,
+            76
+          ]
+        },
+        {
+          "role": "单位与图例",
+          "id": "2560:7855",
+          "size": [
+            516,
+            17
+          ]
+        }
+      ],
+      "figmaName": "Card / 目标达成仪表盘 (Gauge)",
+      "type": "FRAME",
+      "row": 4,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-7703",
+      "size": [
+        560,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 8,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/gauge.png",
+      "layers": "assets/layers/gauge.json",
+      "counts": {
+        "FRAME": 28,
+        "TEXT": 15,
+        "INSTANCE": 1,
+        "VECTOR": 118,
+        "RECTANGLE": 3
+      }
+    },
+    {
+      "id": "2560:7867",
+      "slug": "grouped-bar",
+      "category": "构成与对比",
+      "label": "产品线分组柱图",
+      "aliases": [
+        "分组柱状图",
+        "并列柱",
+        "簇状柱",
+        "分组柱",
+        "季度营收对比",
+        "产品线营收",
+        "本季上季",
+        "grouped bar",
+        "产品线收入",
+        "产品线对比",
+        "产品营收",
+        "季度对比",
+        "季度收入",
+        "产品线",
+        "上季对比",
+        "quarterly revenue by product",
+        "grouped column"
+      ],
+      "intent": "同一类别下并排比较两个时期或系列。",
+      "fields": "类别、当前值、对照值、统一单位，可选领涨口径",
+      "visual": "本期蓝、上期浅灰，原图柱宽 30 px，柱顶带短横。领涨组用浅橙底、橙柱和变化胶囊。",
+      "check": "保持同一零基线和比例。领涨看变化率还是变化额需与标题一致。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:7868",
+          "size": [
+            596,
+            28
+          ]
+        },
+        {
+          "role": "分组柱",
+          "id": "2560:7876",
+          "size": [
+            596,
+            286
+          ]
+        },
+        {
+          "role": "摘要与图例",
+          "id": "2560:7906",
+          "size": [
+            596,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 分组柱状图 (产品线营收对比)",
+      "type": "FRAME",
+      "row": 4,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-7867",
+      "size": [
+        640,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/grouped-bar.png",
+      "layers": "assets/layers/grouped-bar.json",
+      "counts": {
+        "FRAME": 12,
+        "TEXT": 15,
+        "VECTOR": 3,
+        "RECTANGLE": 21
+      }
+    },
+    {
+      "id": "2560:7918",
+      "slug": "stacked-bar",
+      "category": "构成与对比",
+      "label": "回款结构堆叠柱图",
+      "aliases": [
+        "堆叠柱状图",
+        "分段堆叠柱",
+        "堆积柱",
+        "堆叠柱",
+        "回款结构",
+        "新客续约增购",
+        "stacked bar",
+        "新客和续约",
+        "每月回款构成",
+        "分项合计",
+        "结构拆解",
+        "stacked column"
+      ],
+      "intent": "同时读各月总额与新客、续约、增购等组成。",
+      "fields": "周期、互斥分项、金额，可选合计",
+      "visual": "各期分段圆角柱保持相同堆叠顺序，分段间留白，柱顶标总额。聚焦期加淡蓝底。",
+      "check": "逐期核对分项和与总额。区间占比用加总后分子除以分母，区分金额堆叠与百分比堆叠。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:7919",
+          "size": [
+            596,
+            28
+          ]
+        },
+        {
+          "role": "堆叠柱",
+          "id": "2560:7927",
+          "size": [
+            596,
+            286
+          ]
+        },
+        {
+          "role": "摘要与图例",
+          "id": "2560:7967",
+          "size": [
+            596,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 分段堆叠柱图 (回款结构拆解)",
+      "type": "FRAME",
+      "row": 4,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-7918",
+      "size": [
+        640,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/stacked-bar.png",
+      "layers": "assets/layers/stacked-bar.json",
+      "counts": {
+        "FRAME": 11,
+        "TEXT": 21,
+        "VECTOR": 3,
+        "RECTANGLE": 26
+      }
+    },
+    {
+      "id": "2560:7980",
+      "slug": "combo",
+      "category": "全宽报表",
+      "label": "金额与赢单率双轴图",
+      "aliases": [
+        "柱线组合图",
+        "双轴",
+        "双Y轴",
+        "柱线图",
+        "柱折图",
+        "金额与赢单率",
+        "全年复盘",
+        "combo",
+        "dual axis",
+        "金额和赢单率",
+        "赢单率和金额",
+        "双轴复盘",
+        "柱线组合",
+        "双纵轴",
+        "赢单率关联",
+        "combo chart"
+      ],
+      "intent": "同一时间轴下同时分析金额和比率。",
+      "fields": "周期、金额、比率和各自单位，可选目标与预测",
+      "visual": "全宽。左轴金额用柱，右轴比率用黑线。聚焦月深蓝，目标线珊瑚虚线，预测柱斜纹、线段虚线。",
+      "check": "两根轴分别计算刻度与单位。金额目标挂左轴。无预测时移除未来标签、斜纹区与置信度。",
+      "parts": [
+        {
+          "role": "标题与年度",
+          "id": "2560:7981",
+          "size": [
+            1812,
+            30
+          ]
+        },
+        {
+          "role": "双轴绘图区",
+          "id": "2560:7993",
+          "size": [
+            1812,
+            296
+          ]
+        },
+        {
+          "role": "单位与图例",
+          "id": "2560:8196",
+          "size": [
+            1812,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 柱线组合图 (24 栏全景双 Y 轴)",
+      "type": "FRAME",
+      "row": 5,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-7980",
+      "size": [
+        1856,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/combo.png",
+      "layers": "assets/layers/combo.json",
+      "counts": {
+        "FRAME": 38,
+        "TEXT": 32,
+        "INSTANCE": 1,
+        "VECTOR": 143,
+        "RECTANGLE": 19
+      }
+    },
+    {
+      "id": "2560:8213",
+      "slug": "table",
+      "category": "全宽报表",
+      "label": "商机明细宽表",
+      "aliases": [
+        "增强型数据报表",
+        "商机明细报表",
+        "明细表",
+        "宽表",
+        "数据表",
+        "冻结首列",
+        "排序",
+        "合计行",
+        "data table",
+        "table",
+        "商机明细",
+        "明细列表",
+        "逐条查看",
+        "明细报表",
+        "表格",
+        "报表宽表",
+        "客户清单",
+        "商机列表"
+      ],
+      "intent": "逐行核查商机、跟进建议与筛选结果总计。",
+      "fields": "授权范围内的明细、列定义、筛选、排序、分页及汇总口径",
+      "visual": "全宽。表头 36 px，行高 48 px，分隔 1 px，汇总条 38 px。首列客户与商机，概率条、天数和状态分列。",
+      "check": "冻结和排序在实现时单独验证。汇总注明全量或当前页，不能用当前页冒充全部结果。",
+      "parts": [
+        {
+          "role": "标题与排序",
+          "id": "2560:8214",
+          "size": [
+            1812,
+            30
+          ]
+        },
+        {
+          "role": "表头和明细",
+          "id": "2560:8229",
+          "size": [
+            1812,
+            280
+          ]
+        },
+        {
+          "role": "汇总与分页",
+          "id": "2560:8492",
+          "size": [
+            1812,
+            38
+          ]
+        }
+      ],
+      "figmaName": "Card / 增强型数据报表宽表 (冻结首列 + 排序 + 合计行)",
+      "type": "FRAME",
+      "row": 6,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-8213",
+      "size": [
+        1856,
+        420
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 14,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/table.png",
+      "layers": "assets/layers/table.json",
+      "counts": {
+        "FRAME": 95,
+        "TEXT": 66,
+        "INSTANCE": 3,
+        "VECTOR": 116,
+        "RECTANGLE": 9
+      }
+    },
+    {
+      "id": "2560:8500",
+      "slug": "loading",
+      "category": "状态",
+      "label": "AI 流式生成态",
+      "aliases": [
+        "加载中",
+        "生成中",
+        "骨架屏",
+        "流式生成",
+        "AI加载",
+        "loading",
+        "streaming",
+        "正在生成",
+        "正在加载",
+        "等待生成",
+        "加载态",
+        "生成态",
+        "skeleton"
+      ],
+      "intent": "生成图表时说明当前步骤。",
+      "fields": "实际任务阶段、标题，可选已知记录数",
+      "visual": "左上状态标题，已完成步骤用绿色勾，进行中步骤用蓝色胶囊，下方浅蓝占位柱。",
+      "check": "只展示已知步骤和已确认的数量。骨架不标真实刻度，不展示估造的完成度。",
+      "parts": [
+        {
+          "role": "生成标题",
+          "id": "2560:8501",
+          "size": [
+            569.333,
+            21
+          ]
+        },
+        {
+          "role": "步骤",
+          "id": "2560:8509",
+          "size": [
+            378,
+            25
+          ]
+        },
+        {
+          "role": "骨架柱",
+          "id": "2560:8518",
+          "size": [
+            569.333,
+            96
+          ]
+        }
+      ],
+      "figmaName": "State / AI 流式生成态",
+      "type": "FRAME",
+      "row": 7,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-8500",
+      "size": [
+        613.333,
+        224
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          18,
+          22,
+          18,
+          22
+        ],
+        "gap": 12,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/loading.png",
+      "layers": "assets/layers/loading.json",
+      "counts": {
+        "FRAME": 9,
+        "VECTOR": 6,
+        "TEXT": 4,
+        "INSTANCE": 2,
+        "RECTANGLE": 8
+      }
+    },
+    {
+      "id": "2560:8527",
+      "slug": "empty",
+      "category": "状态",
+      "label": "空数据态",
+      "aliases": [
+        "暂无数据",
+        "空数据",
+        "无结果",
+        "空态",
+        "无数据",
+        "重置筛选",
+        "empty",
+        "no data",
+        "没有记录",
+        "没有数据",
+        "暂无记录",
+        "空结果",
+        "查不到商机",
+        "筛选后为空",
+        "什么都没有",
+        "查无结果"
+      ],
+      "intent": "有权查看且请求成功，筛选后没有记录。",
+      "fields": "筛选范围、可执行的恢复动作",
+      "visual": "居中浅灰图标、空态说明与放宽条件的提示，提供重置筛选和可用的替代入口。",
+      "check": "全为零仍可能是有效数据。无权访问、加载失败和未返回不能用空结果掩盖。",
+      "parts": [
+        {
+          "role": "图标",
+          "id": "2560:8528",
+          "size": [
+            44,
+            44
+          ]
+        },
+        {
+          "role": "说明",
+          "id": "2560:8533",
+          "size": [
+            312,
+            43
+          ]
+        },
+        {
+          "role": "恢复动作",
+          "id": "2560:8536",
+          "size": [
+            306,
+            34
+          ]
+        }
+      ],
+      "figmaName": "State / 空数据态",
+      "type": "FRAME",
+      "row": 7,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-8527",
+      "size": [
+        613.333,
+        224
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          18,
+          22,
+          18,
+          22
+        ],
+        "gap": 12,
+        "main": "CENTER",
+        "cross": "CENTER"
+      },
+      "radius": 22,
+      "preview": "assets/previews/empty.png",
+      "layers": "assets/layers/empty.json",
+      "counts": {
+        "FRAME": 8,
+        "VECTOR": 7,
+        "TEXT": 4
+      }
+    },
+    {
+      "id": "2560:8546",
+      "slug": "restricted",
+      "category": "状态",
+      "label": "权限受限与降级态",
+      "aliases": [
+        "无权查看",
+        "权限不足",
+        "无权限",
+        "缺权限",
+        "权限受限",
+        "降级态",
+        "越权",
+        "申请权限",
+        "forbidden",
+        "restricted",
+        "没有权限",
+        "没权限",
+        "无法查看",
+        "访问受限",
+        "受限",
+        "无查看权限",
+        "无权访问",
+        "受限态",
+        "权限降级",
+        "权限申请",
+        "access denied"
+      ],
+      "intent": "查看范围受限时提供返回和申请路径。",
+      "fields": "允许显示的范围描述、可用的授权视图、权限申请入口",
+      "visual": "浅橙锁图标、明确的受限说明、黑色主按钮返回已授权范围、灰色次按钮申请。",
+      "check": "优先判断权限。移除未授权的值、图形、浮层、聚合、隐藏字段和可导出明细。",
+      "parts": [
+        {
+          "role": "锁图标",
+          "id": "2560:8547",
+          "size": [
+            44,
+            44
+          ]
+        },
+        {
+          "role": "受限说明",
+          "id": "2560:8552",
+          "size": [
+            377,
+            43
+          ]
+        },
+        {
+          "role": "切换与申请",
+          "id": "2560:8555",
+          "size": [
+            289,
+            34
+          ]
+        }
+      ],
+      "figmaName": "State / 权限受限与降级态",
+      "type": "FRAME",
+      "row": 7,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-8546",
+      "size": [
+        613.333,
+        224
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          18,
+          22,
+          18,
+          22
+        ],
+        "gap": 12,
+        "main": "CENTER",
+        "cross": "CENTER"
+      },
+      "radius": 22,
+      "preview": "assets/previews/restricted.png",
+      "layers": "assets/layers/restricted.json",
+      "counts": {
+        "FRAME": 7,
+        "VECTOR": 3,
+        "TEXT": 4
+      }
+    },
+    {
+      "id": "2560:8561",
+      "slug": "bubble",
+      "category": "商机分析",
+      "label": "商机健康度四象限",
+      "aliases": [
+        "气泡图",
+        "四象限",
+        "高额高危",
+        "高额停滞",
+        "商机健康度",
+        "风险分布",
+        "scatter",
+        "bubble",
+        "高危大单",
+        "停滞天数",
+        "高额风险",
+        "高额高危商机",
+        "金额和天数",
+        "象限图",
+        "散点气泡"
+      ],
+      "intent": "找出金额大且停滞时间长、应优先干预的商机。",
+      "fields": "商机、停留天数、预计金额、健康状态、金额和时间阈值",
+      "visual": "横轴天数，纵轴金额。虚线划分象限，气泡面积映射金额，右上角高危区浅橙。",
+      "check": "金额同时映射轴和面积，半径按金额平方根缩放。14 天是示例阈值，按真实口径重算。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:8562",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "四象限和气泡",
+          "id": "2560:8570",
+          "size": [
+            569.333,
+            286
+          ]
+        },
+        {
+          "role": "大小说明与图例",
+          "id": "2560:8600",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 商机健康度四象限气泡图 (Bubble)",
+      "type": "FRAME",
+      "row": 8,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-8561",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/bubble.png",
+      "layers": "assets/layers/bubble.json",
+      "counts": {
+        "FRAME": 12,
+        "TEXT": 18,
+        "VECTOR": 6,
+        "RECTANGLE": 2,
+        "ELLIPSE": 13
+      }
+    },
+    {
+      "id": "2560:8612",
+      "slug": "waterfall",
+      "category": "商机分析",
+      "label": "销售管道增减瀑布图",
+      "aliases": [
+        "管道增减",
+        "销售管道为什么变了",
+        "销售管道变化",
+        "金额变动",
+        "净增",
+        "增减归因",
+        "桥图",
+        "瀑布图",
+        "waterfall",
+        "管道变化",
+        "管道增长",
+        "管道净增",
+        "期初期末",
+        "金额增减",
+        "增减变动",
+        "净变化",
+        "扩容和流失",
+        "pipeline change"
+      ],
+      "intent": "解释期初管道如何经过新增、扩容、流失和延期变为期末。",
+      "fields": "期初金额、有序带符号变动项，可选期末核对值",
+      "visual": "期初和期末用落地黑柱，增量蓝、减量橙，延期可加斜纹。中间柱悬浮并用虚线衔接。",
+      "check": "期末应等于期初加变动之和。净变化率以期初为基数，若不一致先核对，不能补造差额。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:8613",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "增减桥接",
+          "id": "2560:8621",
+          "size": [
+            569.333,
+            286
+          ]
+        },
+        {
+          "role": "净变动与图例",
+          "id": "2560:8669",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 销售管道增减瀑布图 (Waterfall)",
+      "type": "FRAME",
+      "row": 8,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-8612",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/waterfall.png",
+      "layers": "assets/layers/waterfall.json",
+      "counts": {
+        "FRAME": 19,
+        "TEXT": 21,
+        "VECTOR": 22,
+        "RECTANGLE": 7
+      }
+    },
+    {
+      "id": "2560:8681",
+      "slug": "sankey",
+      "category": "商机分析",
+      "label": "渠道至赢单桑基图",
+      "aliases": [
+        "桑基图",
+        "渠道流向",
+        "归因流向",
+        "线索来源到赢单",
+        "来源到结果",
+        "赢单路径",
+        "渠道归因",
+        "流量图",
+        "sankey",
+        "线索流向",
+        "流向图",
+        "赢单流向",
+        "流向",
+        "渠道转化路径",
+        "路径归因",
+        "渠道到结果",
+        "从来源到结果"
+      ],
+      "intent": "追踪不同来源经过商机阶段后流向哪些结果。",
+      "fields": "节点、分层、起点到终点的实际流量和单位",
+      "visual": "左来源、中阶段、右结果。带宽随流量变化，赢单蓝、跟进灰、流失橙。",
+      "check": "逐个中间节点核对流入流出。只有每列占比不能反推连线，改用构成图或补充路径数据。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:8682",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "三列节点和流带",
+          "id": "2560:8692",
+          "size": [
+            569.333,
+            286
+          ]
+        },
+        {
+          "role": "结论与图例",
+          "id": "2560:8735",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 渠道至赢单归因桑基图 (Sankey)",
+      "type": "FRAME",
+      "row": 8,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-8681",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/sankey.png",
+      "layers": "assets/layers/sankey.json",
+      "counts": {
+        "FRAME": 14,
+        "TEXT": 25,
+        "INSTANCE": 1,
+        "VECTOR": 16,
+        "RECTANGLE": 11
+      }
+    },
+    {
+      "id": "2560:8748",
+      "slug": "cohort",
+      "category": "商机分析",
+      "label": "留存同期群矩阵",
+      "aliases": [
+        "客户留存",
+        "留存矩阵",
+        "同期群",
+        "群组分析",
+        "批次留存",
+        "NDR",
+        "cohort",
+        "retention",
+        "签约批次",
+        "不同批次",
+        "客户留存率",
+        "净收入留存",
+        "批次和月龄",
+        "月龄",
+        "留存分析"
+      ],
+      "intent": "比较签约批次在相同生命周期内的留存表现。",
+      "fields": "批次、基数、相对月龄、已观察值、留存口径及预警线",
+      "visual": "签约批次按行，相对月龄按列。蓝色阶表示留存，重点风险橙色描边，未到期格使用短横。",
+      "check": "客户数留存与收入留存 NDR 分开定义。未观察项不填 0，均值和预警均从同口径数据重算。",
+      "parts": [
+        {
+          "role": "标题与均值",
+          "id": "2560:8749",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "同期群矩阵",
+          "id": "2560:8759",
+          "size": [
+            569.333,
+            262
+          ]
+        },
+        {
+          "role": "焦点与分档",
+          "id": "2560:8838",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 客户留存同期群矩阵 (Cohort)",
+      "type": "FRAME",
+      "row": 9,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-8748",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/cohort.png",
+      "layers": "assets/layers/cohort.json",
+      "counts": {
+        "FRAME": 54,
+        "TEXT": 42,
+        "VECTOR": 3,
+        "RECTANGLE": 3
+      }
+    },
+    {
+      "id": "2560:8850",
+      "slug": "heatmap",
+      "category": "商机分析",
+      "label": "团队跟进热力图",
+      "aliases": [
+        "活跃度热力图",
+        "热力图",
+        "跟进频次",
+        "人日触达",
+        "拜访频次",
+        "成员日期",
+        "heatmap",
+        "heat map",
+        "每天打了多少电话",
+        "每天跟进",
+        "人均触达",
+        "电话次数",
+        "跟进活跃",
+        "销售活跃度",
+        "拜访次数",
+        "触达次数",
+        "跟进次数",
+        "个人活跃度"
+      ],
+      "intent": "快速定位哪些成员在哪几天跟进较多或较少。",
+      "fields": "成员、日期、次数，可选拜访、会议、电话明细",
+      "visual": "横轴日期、纵轴成员。蓝色阶编码次数，选中单元格加深描边和明细浮层，右下标低到高。",
+      "check": "颜色使用同一量纲，不把未记录当零。核对各触达方式合计和人均分母。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:8851",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "成员日期矩阵",
+          "id": "2560:8859",
+          "size": [
+            569.333,
+            286
+          ]
+        },
+        {
+          "role": "日均和色阶",
+          "id": "2560:8929",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 团队跟进活跃度热力图 (Heatmap)",
+      "type": "FRAME",
+      "row": 9,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-8850",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/heatmap.png",
+      "layers": "assets/layers/heatmap.json",
+      "counts": {
+        "FRAME": 9,
+        "TEXT": 22,
+        "VECTOR": 3,
+        "RECTANGLE": 55
+      }
+    },
+    {
+      "id": "2560:8939",
+      "slug": "radar",
+      "category": "商机分析",
+      "label": "MEDDIC 赢单诊断雷达图",
+      "aliases": [
+        "赢单评估",
+        "商机评分",
+        "雷达图",
+        "雷达",
+        "六维评分",
+        "销售诊断",
+        "MEDDIC",
+        "radar",
+        "能力雷达",
+        "能力短板",
+        "多维评分",
+        "短板",
+        "赢单诊断",
+        "六维雷达"
+      ],
+      "intent": "将单个商机与历史赢单基准逐维对照，定位短板。",
+      "fields": "同量纲维度、当前得分，可选历史基准、样本量、权重和阈值",
+      "visual": "左侧蓝色实线浅填充，历史均值灰色虚线，短板用橙点。右侧展示总分、短板和建议。",
+      "check": "保持轴顺序与量程一致。六轴沿用原稿业务定义，缺权重不编总分，缺历史样本不画基准。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:8940",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "雷达和评分说明",
+          "id": "2560:8948",
+          "size": [
+            569.333,
+            276
+          ]
+        },
+        {
+          "role": "样本和图例",
+          "id": "2560:8985",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / MEDDIC 赢单评估雷达图 (Radar)",
+      "type": "FRAME",
+      "row": 9,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-8939",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/radar.png",
+      "layers": "assets/layers/radar.json",
+      "counts": {
+        "FRAME": 19,
+        "TEXT": 15,
+        "VECTOR": 23
+      }
+    },
+    {
+      "id": "2560:8997",
+      "slug": "gantt",
+      "category": "客户与业绩",
+      "label": "商机推进甘特图",
+      "aliases": [
+        "甘特图",
+        "项目时间轴",
+        "商机排期",
+        "推进进度",
+        "进度计划",
+        "阻塞",
+        "时间排期",
+        "gantt",
+        "推进计划",
+        "商机时间线",
+        "实际和计划",
+        "商机进度",
+        "商机推进",
+        "审批卡点",
+        "项目排期",
+        "计划进度",
+        "timeline"
+      ],
+      "intent": "沿同一日历比较多笔商机的推进、阻塞和预计周期。",
+      "fields": "商机、起止日期、已推进区间，可选阻塞、计划节点、基准日",
+      "visual": "左侧客户与金额，蓝色实条为已推进，蓝斜纹为预计，橙色为阻塞。竖虚线标今日。",
+      "check": "各区间位置按实际日期比例计算。基准日在范围外时调整窗口或省略今日线。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:8998",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "时间轴和商机行",
+          "id": "2560:9006",
+          "size": [
+            569.333,
+            286
+          ]
+        },
+        {
+          "role": "时间范围与图例",
+          "id": "2560:9144",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 大客户商机推进甘特图 (Gantt)",
+      "type": "FRAME",
+      "row": 10,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-8997",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/gantt.png",
+      "layers": "assets/layers/gantt.json",
+      "counts": {
+        "FRAME": 27,
+        "TEXT": 25,
+        "VECTOR": 93,
+        "RECTANGLE": 16
+      }
+    },
+    {
+      "id": "2560:9158",
+      "slug": "committee",
+      "category": "客户与业绩",
+      "label": "大客户决策链图谱",
+      "aliases": [
+        "决策链",
+        "关系图谱",
+        "决策人关系",
+        "角色关系",
+        "组织架构",
+        "关键人",
+        "购买委员会",
+        "buying committee",
+        "org graph",
+        "谁能拍板",
+        "拍板人",
+        "决策权",
+        "谁拍板",
+        "审批关系",
+        "决策图谱",
+        "购买决策",
+        "关键角色",
+        "决策人",
+        "谁说了算",
+        "关系网"
+      ],
+      "intent": "理清关键人、最终拍板人和审批卡点之间的关系。",
+      "fields": "获准展示的角色、关系边、立场，可选互动次数和职责",
+      "visual": "分层角色卡与连接线。关键决策蓝，支持绿，中立灰，阻力橙。卡内并列职责、态度与互动次数。",
+      "check": "仅连接已知关系。互动次数少不自动推断反对或上下级关系，不带入原稿联系人。",
+      "parts": [
+        {
+          "role": "标题与客户",
+          "id": "2560:9159",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "人物卡和连线",
+          "id": "2560:9170",
+          "size": [
+            569.333,
+            286
+          ]
+        },
+        {
+          "role": "卡点与图例",
+          "id": "2560:9226",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 大客户决策链关系图谱 (Buying Committee)",
+      "type": "FRAME",
+      "row": 10,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-9158",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/committee.png",
+      "layers": "assets/layers/committee.json",
+      "counts": {
+        "FRAME": 38,
+        "TEXT": 30,
+        "VECTOR": 9,
+        "ELLIPSE": 3
+      }
+    },
+    {
+      "id": "2560:9238",
+      "slug": "tornado",
+      "category": "客户与业绩",
+      "label": "赢单与丢单双向归因图",
+      "aliases": [
+        "双向归因",
+        "赢单vs丢单",
+        "赢单丢单原因",
+        "丢单原因",
+        "赢单驱动",
+        "龙卷风图",
+        "双向条形图",
+        "diverging",
+        "tornado",
+        "成败原因",
+        "丢单归因",
+        "输赢分析",
+        "赢单原因",
+        "正负向",
+        "赢单与丢单",
+        "得失原因",
+        "赢单和丢单"
+      ],
+      "intent": "并排比较丢单原因与赢单驱动的排序和幅度。",
+      "fields": "两组因素及各自占比、样本、周期和是否多选",
+      "visual": "中间零轴，左橙表示丢单，右蓝表示赢单，类别文字位于外侧。",
+      "check": "两侧共用绝对比例尺，负号只表示方向。分母分别标明，多选时不强求总和 100%。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:9239",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "双向条形",
+          "id": "2560:9247",
+          "size": [
+            569.333,
+            286
+          ]
+        },
+        {
+          "role": "样本与图例",
+          "id": "2560:9285",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 赢单vs丢单双向归因图 (Diverging Tornado)",
+      "type": "FRAME",
+      "row": 10,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-9238",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/tornado.png",
+      "layers": "assets/layers/tornado.json",
+      "counts": {
+        "FRAME": 12,
+        "TEXT": 26,
+        "VECTOR": 5,
+        "RECTANGLE": 13,
+        "INSTANCE": 2
+      }
+    },
+    {
+      "id": "2560:9295",
+      "slug": "treemap",
+      "category": "客户与业绩",
+      "label": "行业营收矩形树图",
+      "aliases": [
+        "矩形树图",
+        "矩形树状图",
+        "树地图",
+        "行业营收占比",
+        "营收规模",
+        "面积占比",
+        "treemap",
+        "tree map",
+        "各行业营收",
+        "行业占比",
+        "矩形树",
+        "行业收入",
+        "规模和增长",
+        "营收分布",
+        "面积图分区"
+      ],
+      "intent": "同时展示各行业营收规模与增速差异。",
+      "fields": "行业或层级、非负金额，可选增长率和分档规则",
+      "visual": "面积表示收入规模，颜色表示增速，块内尽量保留行业、金额和增速。小块可合并为其他。",
+      "check": "必须按数值重新分区。负金额不取绝对值冒充份额。小块文字放不下时移入明细。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:9296",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "面积分区",
+          "id": "2560:9304",
+          "size": [
+            569.333,
+            284
+          ]
+        },
+        {
+          "role": "面积说明与图例",
+          "id": "2560:9343",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 行业营收矩形树图 (Treemap)",
+      "type": "FRAME",
+      "row": 11,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-9295",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/treemap.png",
+      "layers": "assets/layers/treemap.json",
+      "counts": {
+        "FRAME": 27,
+        "TEXT": 27,
+        "VECTOR": 3,
+        "RECTANGLE": 3
+      }
+    },
+    {
+      "id": "2560:9355",
+      "slug": "bullet",
+      "category": "客户与业绩",
+      "label": "多区域业绩子弹图",
+      "aliases": [
+        "子弹图",
+        "子弹对比图",
+        "区域达成",
+        "大区目标",
+        "目标对比",
+        "多区域业绩",
+        "各区达成率",
+        "bullet chart",
+        "bullet",
+        "各区目标",
+        "区域业绩",
+        "区域目标",
+        "多区域",
+        "各地达标",
+        "各大区",
+        "各区域",
+        "多个区域",
+        "各团队达成",
+        "多组达成率",
+        "各部门达成率",
+        "各区达标",
+        "各地完成率",
+        "目标达成对比"
+      ],
+      "intent": "比较多个区域的业绩是否达标、是否落后于时间进度。",
+      "fields": "区域、实际额和目标额或达成率，可选进度及及格线",
+      "visual": "浅灰背景分区，条长为实际达成率，黑色竖线为目标，落后时间基准用橙色。",
+      "check": "达标线与时间预警基准分开。原稿示例上限 120%，超过时扩展比例尺，不截成 100%。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:9356",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "区域进度与目标线",
+          "id": "2560:9364",
+          "size": [
+            569.333,
+            284
+          ]
+        },
+        {
+          "role": "基准与图例",
+          "id": "2560:9406",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 多区域业绩子弹对比图 (Bullet Chart)",
+      "type": "FRAME",
+      "row": 11,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-9355",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/bullet.png",
+      "layers": "assets/layers/bullet.json",
+      "counts": {
+        "FRAME": 16,
+        "TEXT": 19,
+        "VECTOR": 3,
+        "RECTANGLE": 25
+      }
+    },
+    {
+      "id": "2560:9418",
+      "slug": "boxplot",
+      "category": "客户与业绩",
+      "label": "成单周期箱线图",
+      "aliases": [
+        "箱线图",
+        "箱须图",
+        "周期分布",
+        "中位数",
+        "异常长单",
+        "成单周期",
+        "四分位",
+        "box plot",
+        "boxplot",
+        "签约周期",
+        "成交天数",
+        "中位成交",
+        "离群点",
+        "异常值",
+        "箱型图",
+        "箱形图",
+        "四分位数",
+        "box and whisker"
+      ],
+      "intent": "比较不同客群典型成交天数、波动区间和异常长单。",
+      "fields": "分组原始天数或每组五数概括、须线定义，可选已判定异常点",
+      "visual": "横向箱体覆盖 P25 到 P75，黑线标中位数，须线灰，异常点用珊瑚橙。",
+      "check": "先确认四分位和异常规则。只有平均数或中位数时不能推导箱体，改用对比条形。",
+      "parts": [
+        {
+          "role": "标题",
+          "id": "2560:9419",
+          "size": [
+            569.333,
+            28
+          ]
+        },
+        {
+          "role": "箱须与异常点",
+          "id": "2560:9427",
+          "size": [
+            569.333,
+            284
+          ]
+        },
+        {
+          "role": "中位数与图例",
+          "id": "2560:9476",
+          "size": [
+            569.333,
+            18
+          ]
+        }
+      ],
+      "figmaName": "Card / 成单周期区间箱线图 (Box Plot)",
+      "type": "FRAME",
+      "row": 11,
+      "url": "https://www.figma.com/design/RMNHODwNkzRvyObMX3RyR4/EVO-Crm?node-id=2560-9418",
+      "size": [
+        613.333,
+        410
+      ],
+      "layout": {
+        "kind": "VERTICAL",
+        "paddingTRBL": [
+          16,
+          22,
+          16,
+          22
+        ],
+        "gap": 10,
+        "main": "SPACE_BETWEEN",
+        "cross": "MIN"
+      },
+      "radius": 22,
+      "preview": "assets/previews/boxplot.png",
+      "layers": "assets/layers/boxplot.json",
+      "counts": {
+        "FRAME": 15,
+        "TEXT": 20,
+        "VECTOR": 15,
+        "RECTANGLE": 15,
+        "ELLIPSE": 5
+      }
+    }
+  ]
+}
