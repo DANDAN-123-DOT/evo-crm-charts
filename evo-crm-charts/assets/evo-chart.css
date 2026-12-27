@@ -1,0 +1,79 @@
+/* EVO / Charts · Light | Figma 变量对应的 Web 名称。长度按 px 表示。 */
+:root {
+  --evo-chart-series-primary: #363DFF;
+  --evo-chart-series-secondary: #111111;
+  --evo-chart-series-accent: #EE5227;
+  --evo-chart-series-muted: #D5D9E4;
+  --evo-chart-series-positive: #128A3E;
+  --evo-chart-surface-card: #FFFFFF;
+  --evo-chart-surface-canvas: #F4F5F7;
+  --evo-chart-surface-ai-tint: #F4F6FF;
+  --evo-chart-surface-pill: #F6F7FA;
+  --evo-chart-surface-positive-tint: #EAF8EE;
+  --evo-chart-surface-accent-tint: #FFF1EC;
+  --evo-chart-surface-brand-tint: #EEF0FF;
+  --evo-chart-grid-line: #F0F2F5;
+  --evo-chart-border-subtle: #E8EBF0;
+  --evo-chart-text-primary: #111111;
+  --evo-chart-text-secondary: #6B7280;
+  --evo-chart-text-muted: #9CA3AF;
+  --evo-chart-brand-black: #000000;
+  --evo-chart-gutter: 8px;
+  --evo-chart-card-pad-x: 22px;
+  --evo-chart-card-pad-y: 16px;
+  --evo-chart-ios-pad: 16px;
+  --evo-chart-section-gap: 10px;
+  --evo-chart-radius-card-web: 22px;
+  --evo-chart-radius-card-ios: 20px;
+  --evo-chart-radius-bar: 8px;
+  --evo-chart-radius-pill: 99px;
+  --evo-chart-col-3: 222px;
+  --evo-chart-col-6: 460px;
+  --evo-chart-col-8: 618px;
+  --evo-chart-col-12: 936px;
+  --evo-chart-h-05u: 98px;
+  --evo-chart-h-1u: 197px;
+  --evo-chart-h-2u: 410px;
+  --evo-chart-h-4u: 836px;
+}
+
+/* 下列是「图表汇总」专用补充值。按本页面的 64 栏规范排版，不用固定宽度变量代替列跨度。 */
+.evo-charts {
+  --evo-spec-h1: 98px;
+  --evo-spec-h2: 224px;
+  --evo-spec-h3: 356px;
+  --evo-spec-h4: 410px;
+  --evo-spec-grid-line: #E3E6EE;
+  --evo-spec-fourth: #6D74FF;
+  --evo-spec-fifth: #F38B67;
+  --evo-spec-sixth: #9CA3AF;
+  --evo-spec-title: #212121;
+  display: grid;
+  grid-template-columns: repeat(64, minmax(0, 1fr));
+  gap: var(--evo-chart-gutter);
+  background: var(--evo-chart-surface-canvas);
+  color: var(--evo-chart-text-primary);
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+.evo-charts > .evo-card {
+  box-sizing: border-box;
+  grid-column: span var(--span, 32);
+  min-width: 0;
+  min-height: var(--evo-spec-h4);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--evo-chart-section-gap);
+  background: var(--evo-chart-surface-card);
+  border-radius: var(--evo-chart-radius-card-web);
+  padding: var(--evo-chart-card-pad-y) var(--evo-chart-card-pad-x);
+}
+.evo-charts > .evo-card[data-size="h1"] { min-height: var(--evo-spec-h1); padding: 12px 20px; gap: 4px; }
+.evo-charts > .evo-card[data-size="h2"] { min-height: var(--evo-spec-h2); padding-block: 18px; gap: 12px; }
+.evo-charts > .evo-card[data-size="h3"] { min-height: var(--evo-spec-h3); }
+.evo-charts .evo-title { font-size: 16px; line-height: 22px; font-weight: 500; color: var(--evo-spec-title); }
+.evo-charts .evo-kpi { font-size: 30px; line-height: 42px; font-weight: 700; color: #1D1C23; }
+.evo-charts .evo-tick { font-size: 12px; line-height: 17px; color: var(--evo-chart-text-muted); }
+.evo-charts .evo-hatch {
+  background-image: repeating-linear-gradient(135deg, transparent 0 5px, rgb(255 255 255 / 46%) 5px 6.5px);
+}
