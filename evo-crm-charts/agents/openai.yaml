@@ -1,0 +1,4 @@
+interface:
+  display_name: "EVO CRM 图表库"
+  short_description: "按 EVO CRM 规范选用图表、搭建看板并复用 Figma 原稿"
+  default_prompt: "用 $evo-crm-charts 根据我的业务问题和数据选图，按原组件库的栅格、配色和交互设计看板。"
